@@ -18,12 +18,12 @@
   </div>
 </header>
 
-<!-- Draft written to match what the app does as of 2026-10-18. Have it reviewed before relying on it,
+<!-- Draft written to match what the app does as of 2026-12-23 (0.1.2). Have it reviewed before relying on it,
      and update it whenever the app starts collecting or sending anything new (e.g. analytics, crash
      reports, accounts, the phone fallback). -->
 <main class="doc">
   <h1>Privacy policy</h1>
-  <p class="updated">Last updated October 19, 2026</p>
+  <p class="updated">Last updated December 23, 2026</p>
 
   <p><strong>The short version:</strong> MeetChime reads your calendar so it can ring when your meetings start. That information stays on your Mac. We don't have servers that receive your calendar, we don't sell or share your data, and we don't use it for advertising.</p>
 
@@ -31,18 +31,21 @@
   <p>When you connect your Google account, MeetChime asks Google for read-only access to your calendars (the <code>calendar.readonly</code> permission). It uses this to read, for events from the last 12 hours through the next 14 days:</p>
   <ul>
     <li>event titles, start and end times, and whether an event repeats;</li>
-    <li>your response to the invitation (accepted, declined and so on) and how many other people are invited;</li>
-    <li>the location, description and conference details, only to find a Zoom, Google Meet or Microsoft Teams link to join.</li>
+    <li>the guest list, only to find your response to the invitation (accepted, declined and so on) and count how many other people are invited. MeetChime doesn't keep guests' names or email addresses;</li>
+    <li>the location, description and conference details, only to find the link to join the video call (Zoom, Google Meet, Microsoft Teams, Webex and similar services).</li>
   </ul>
+  <p>If any of those events has a Google Meet link, MeetChime also reads <strong>the email address of your Google account</strong>, only so that Meet opens with the right account if you use more than one.</p>
   <p>MeetChime cannot create, change or delete anything in your calendar.</p>
 
   <h2>How it's used</h2>
   <p>Only to decide when to alert you, to show your upcoming meetings in the menu bar, and to open the meeting link when you choose Join.</p>
+  <p>Joining opens the link in your browser or the meeting service's own app, and that service's privacy policy applies from there. For Google Meet, MeetChime adds your email address to the link, so it goes to Google and is saved in your browser's history like any other address you visit.</p>
 
   <h2>Where it's stored</h2>
   <ul>
     <li><strong>Calendar events</strong> are kept in the app's memory and refreshed about once a minute.</li>
-    <li><strong>Your settings</strong> (which meetings ring, ringtone, alert timing) and a short record of which meetings you joined or dismissed are stored in a database on your Mac.</li>
+    <li><strong>Your email address</strong> is kept only in the app's memory, and is forgotten when you sign out or quit.</li>
+    <li><strong>Your settings</strong> (which meetings ring, ringtone, alert timing) and a short record of which meetings you were alerted to, joined or dismissed are stored in a database on your Mac.</li>
     <li><strong>Your Google sign-in</strong> is stored in the macOS Keychain on your Mac.</li>
   </ul>
   <p>None of this is sent to MeetChime. The app talks directly to Google's servers to read your calendar and to sign you in.</p>
@@ -51,7 +54,7 @@
   <p>A few times a day, MeetChime asks GitHub (where its downloads are hosted) whether a newer version is available, and downloads it if so. Like any website visit, GitHub sees your IP address and that the request came from MeetChime. No calendar data, account details or other personal information is sent. Updates are signed, and the app refuses any update that isn't.</p>
 
   <h2>Feedback you choose to send</h2>
-  <p>If you use "Send feedback" or "A meeting didn't ring", MeetChime prepares a report that you can review before sending. Sending it opens your own email app, so nothing is sent unless you press Send. If you include diagnostics, the report contains the app and macOS versions, sync status and a list of recent app events. It does not include meeting titles, attendees or other calendar details. We use reports only to fix problems and improve the app.</p>
+  <p>If you use "Send feedback" or "A meeting didn't ring", MeetChime prepares a report that you can review before sending. Sending it opens your own email app, so nothing is sent unless you press Send. If you include diagnostics, the report contains the app and macOS versions, sync status and a list of recent app events. If you report a meeting that didn't ring, it also contains that meeting's start and end times, whether it repeats, how many other people are invited, your response, and which video service it uses. The diagnostics never include meeting titles, descriptions, links, or guests' names or email addresses. As with any email, we see the address you send it from. We use reports only to fix problems and improve the app.</p>
 
   <h2>What we don't do</h2>
   <ul>
@@ -65,7 +68,7 @@
 
   <h2>Removing your data</h2>
   <ul>
-    <li>Choose "Sign out of Google" in MeetChime to delete your sign-in from the Keychain.</li>
+    <li>Choose "Sign out of Google" in MeetChime to delete your sign-in from the Keychain and clear your email address and calendar events from the app.</li>
     <li>Revoke MeetChime's access at any time in your <a href="https://myaccount.google.com/permissions">Google account permissions</a>.</li>
     <li>Deleting the app and its folder in <code>~/Library/Application Support</code> removes your settings.</li>
   </ul>
