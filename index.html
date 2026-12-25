@@ -34,9 +34,9 @@
   "applicationCategory": "BusinessApplication",
   "applicationSubCategory": "Meeting reminder",
   "operatingSystem": "macOS 14 or later",
-  "softwareVersion": "0.1.4",
+  "softwareVersion": "0.1.5",
   "downloadUrl": "https://github.com/hhussain119/meetchime-site/releases/latest/download/MeetChime.dmg",
-  "fileSize": "13.8MB",
+  "fileSize": "14.1MB",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "publisher": { "@type": "Organization", "name": "MeetChime", "url": "https://meetchime.app/", "email": "support@meetchime.app" }
 }
@@ -69,7 +69,7 @@
         </a>
         <a class="btn ghost" href="#how">See how it works</a>
       </div>
-      <p class="fine" id="download-note">macOS 14 Sonoma or later · Works with Google Calendar</p>
+      <p class="fine" id="download-note">macOS 14 Sonoma or later · Works with Google Calendar and Apple Calendar</p>
       <div class="shot"><img src="/assets/ring-screen.jpg" alt="MeetChime's full-screen alert: a blue frosted screen saying 'Starting now: Design review', with Join Zoom, Snooze and Dismiss buttons" width="1200" height="760"></div>
     </div>
   </div>
@@ -82,12 +82,12 @@
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
           <h3>Fills your screen</h3>
-          <p>A frosted, full-screen alert appears over everything, including full-screen apps, right when the meeting starts.</p>
+          <p>A frosted, full-screen alert appears over everything on every display, including full-screen apps, right when the meeting starts.</p>
         </div>
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3H4a4 4 0 0 0 2-3v-3a7 7 0 0 1 4-6M9 17v1a3 3 0 0 0 6 0v-1"/></svg></div>
           <h3>A gentle chime that grows</h3>
-          <p>A soft marimba starts quietly and slowly gets louder until you respond. It even rings through muted or low volume.</p>
+          <p>A soft marimba starts quietly and slowly gets louder until you respond. If your Mac is muted, or you don't answer, it turns the volume up.</p>
         </div>
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l4.6-2.3a1 1 0 0 1 1.4.9v6.8a1 1 0 0 1-1.4.9L15 14z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg></div>
@@ -102,7 +102,7 @@
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V9a3 3 0 0 1 3-3h13m-3-3 3 3-3 3M20 12v3a3 3 0 0 1-3 3H4m3 3-3-3 3-3"/></svg></div>
           <h3>You decide what rings</h3>
-          <p>Video meetings ring automatically. Mute any meeting with one click, just this once or every time it repeats.</p>
+          <p>Meetings with a video link or other guests ring automatically. Mute any of them with one click, just this once or every time it repeats.</p>
         </div>
         <div class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
@@ -120,12 +120,12 @@
         <p class="sub">MeetChime lives in your Mac's menu bar with a quiet countdown to your next meeting.</p>
         <ul>
           <li>See today's and tomorrow's meetings at a glance</li>
-          <li>"In progress" and "Ends in 12m" so you always know where you are</li>
+          <li>See how long until the next one, and how long is left of this one</li>
           <li>Tap the bell on any meeting to mute it or bring it back</li>
           <li>Join straight from the list</li>
         </ul>
       </div>
-      <div class="panel-shot"><img src="/assets/menu-panel.jpg" loading="lazy" alt="The MeetChime menu bar panel listing upcoming meetings with countdowns and bell toggles" width="680" height="1230"></div>
+      <div class="panel-shot"><img src="/assets/menu-panel.jpg" loading="lazy" alt="The MeetChime menu bar panel listing upcoming meetings with countdowns, a Join button and bell toggles" width="680" height="1042"></div>
     </div>
   </section>
 
@@ -135,7 +135,7 @@
       <p class="sub">No account to create. No settings to learn.</p>
       <div class="steps">
         <div class="card"><h3>Download and open</h3><p>Drag MeetChime to Applications and open it. It lives in your menu bar.</p></div>
-        <div class="card"><h3>Connect your calendar</h3><p>Sign in with Google. MeetChime only asks to read your calendar.</p></div>
+        <div class="card"><h3>Connect your calendar</h3><p>Sign in with Google, or use the calendars in Apple's Calendar app. MeetChime only reads them.</p></div>
         <div class="card"><h3>Get back to work</h3><p>When a meeting starts, MeetChime chimes. That's it.</p></div>
       </div>
     </div>
@@ -146,17 +146,18 @@
       <h2>Frequently asked questions</h2>
       <div class="faq">
         <details><summary>How is MeetChime different from calendar notifications?</summary><p>Google Calendar and macOS show a small banner that disappears in seconds and is silenced by Focus. MeetChime shows a full-screen alert with a chime that grows until you respond, and a button that joins the call directly.</p></details>
-        <details><summary>Which calendars does it work with?</summary><p>Google Calendar today, including Google Workspace accounts. Outlook and iCloud are on the roadmap.</p></details>
-        <details><summary>Which meetings ring?</summary><p>By default, meetings with a video link and at least one other person, that you haven't declined. You can turn any meeting on or off with one click, for a single occurrence or every time it repeats.</p></details>
+        <details><summary>Which calendars does it work with?</summary><p>Google Calendar, including Google Workspace accounts, and the calendars in your Mac's own Calendar app, such as iCloud. You can use both: a meeting that's in more than one rings once. Signing in to Outlook is on the roadmap.</p></details>
+        <details><summary>Which meetings ring?</summary><p>By default, anything that looks like a meeting: one with a video link, other guests, or a phone number or web link as its location. Not ones you've declined, and not all-day events. You can turn any meeting on or off with one click, for a single occurrence or every time it repeats.</p></details>
         <details><summary>Which video calls can it join?</summary><p>Zoom, Google Meet, Microsoft Teams, Webex, and more than 20 others, including Slack huddles, GoTo Meeting, RingCentral, Whereby, Jitsi and FaceTime links. MeetChime finds the link in your calendar event for you.</p></details>
         <details><summary>What if two meetings start at the same time?</summary><p>You get one alert that lists them all, each with its own Join button, so you can pick the one you're going to.</p></details>
+        <details><summary>What if I'm already in a call?</summary><p>If another app is using your microphone, the alert appears without a sound, so nobody on the call hears it. If the call ends while the alert is up, the chime starts.</p></details>
         <details><summary>What if I'm away from my desk when it rings?</summary><p>The chime stops after 15 minutes if nobody answers, so it won't ring all afternoon. The alert stays on your screen until the meeting ends, so you'll see it when you're back.</p></details>
         <details><summary>Does it help with ADHD, hyperfocus or time blindness?</summary><p>Many people miss meetings because they're deep in focus and a small notification doesn't register. MeetChime was built for exactly that moment: the full-screen alert interrupts your focus right when the meeting starts, so you don't have to keep an eye on the clock.</p></details>
         <details><summary>Will it ring if my Mac is asleep?</summary><p>A sleeping Mac can't ring. As soon as you wake it, MeetChime shows any meeting that's already started so you can jump straight in. A phone fallback for when your laptop is closed is on the roadmap.</p></details>
         <details><summary>Does it work with Focus and Do Not Disturb?</summary><p>Yes. Focus silences notifications, but MeetChime's alert is its own full-screen window, so it still gets through.</p></details>
         <details><summary>What does MeetChime do with my calendar data?</summary><p>It reads your events to know when to ring, and keeps them on your Mac. Nothing is sent to us. See the <a href="/privacy">privacy policy</a> for details.</p></details>
         <details><summary>How much does it cost?</summary><p>MeetChime for Mac is free. There's no trial period, and you don't need a credit card.</p></details>
-        <details><summary>I found a bug or have an idea</summary><p>Choose "Report a problem or send feedback" in the MeetChime menu, or "A meeting didn't ring" if you missed an alert. You can also email <a href="mailto:support@meetchime.app">support@meetchime.app</a>.</p></details>
+        <details><summary>I found a bug or have an idea</summary><p>Choose "Help and feedback" in the MeetChime menu. If you missed an alert, "A meeting didn't ring" tells you why. You can also email <a href="mailto:support@meetchime.app">support@meetchime.app</a>.</p></details>
       </div>
     </div>
   </section>
@@ -200,7 +201,7 @@
       a.querySelector('svg')?.remove(); // the Apple logo is for the real download
     }
   }
-  if (!RELEASED) document.getElementById('download-note').textContent = 'Download coming soon · macOS 14 Sonoma or later · Works with Google Calendar';
+  if (!RELEASED) document.getElementById('download-note').textContent = 'Download coming soon · macOS 14 Sonoma or later · Works with Google Calendar and Apple Calendar';
 </script>
 </body>
 </html>
